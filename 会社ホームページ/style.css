@@ -1,0 +1,200 @@
+html {
+    font-size: 100%;
+}
+body {
+    font-family: "HiraginoCustom","Hiragino Kaku Gothic ProN",sans-serif;
+    color: #24292e 1px solid;
+}
+img {
+    width: 100%;
+    vertical-align: bottom;
+    object-fit: cover;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 68px;
+}
+@font-face {
+  font-family: "HiraginoCustom"; /* あなたがCSS内で使うための名前 */
+  src: url("./font/hiragino-kaku-gothic-pro-w3.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* header */
+header {
+    max-width: 857px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 121px;
+    margin-bottom: 121px;
+}
+.image {
+    width: 120px;
+    line-height: 1px;
+}
+header ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+header li img {
+    width: 20px;
+    height: 20px;
+}
+header li {
+    margin-right: 30px;
+}
+header li :last-child{
+    margin-right: none;
+}
+
+/* mainvisual */
+.mainvisual {
+    max-height: 420px;
+}
+
+/* main */
+.container {
+    max-width: 857px;
+    margin: auto;
+}
+section {
+    margin-bottom: 130px;
+}
+/* about */
+.about p {
+    margin-bottom: 30px;
+}
+.about p :last-child {
+    margin-bottom: 0;
+}
+/* news */
+.flex img {
+    width: 32%
+}
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+/* 1番目から3番目の画像だけにマージンを当てる */
+.flex img:nth-child(-n+3) {
+  margin-bottom: 23px;
+}
+/* news */
+.news dl {
+    display: flex; 
+    flex-wrap: wrap;
+    border-top: 1px solid #c8c8c8;
+}
+.news dt {
+    width: 20%;
+    border-bottom: 1px solid #c8c8c8;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.news dd {
+    width: 80%;
+    border-bottom: 1px solid #c8c8c8;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* contact */
+form {
+    margin-bottom: 30px;
+}
+.contact dl {
+    display: flex;
+    flex-wrap: wrap;
+}
+.contact dt {
+    width: 15%;
+}
+.contact dd{
+    width: 85%;
+}
+input {
+    width: 100%;
+    margin-bottom: 10px;
+}
+#name {
+    height: 44px;
+}
+#email {
+    height: 44px;
+}
+textarea {
+    height: 166px;
+    width: 100%;
+    margin: auto;
+}
+#btn {
+    display: flex;
+    justify-content: center;
+}
+#btn input {
+    width: 200px;
+    height: 52px;
+    background-color: black;
+    color: white;
+    padding: 0;
+    border: 0;
+}
+/* footer */
+footer {
+    height: 32px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer p {
+    color: white;
+    font-size: 0.8rem;
+}
+
+/* media */
+@media screen and (max-width:632px) {
+header {
+    flex-direction: column;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+header ul {
+    justify-content: center;
+}
+.image {
+    margin: auto;
+}
+.mainvisual{
+    max-height: 100%;
+    margin-bottom: 80px;
+}
+.container {
+    width: 93vw;
+}
+.flex {
+    flex-direction: column;
+}
+.flex img {
+    width: 100%;
+}
+.flex img:nth-child(-n+3){
+    margin-bottom: 0px;
+}
+.flex img:nth-child(-n+5){
+    margin-bottom: 23px;
+}
+.news dd {
+    width: 100%;
+}
+.news dt {
+    border-bottom: 0;
+}
+.contact dd {
+    width: 100%;
+}
+}

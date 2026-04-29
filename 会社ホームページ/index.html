@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Work</title>
+    <!-- reset.css modern-css-reset -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/modern-css-reset/dist/reset.min.css"
+/>
+<link rel="icon" href="img/favicon.ico">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <div class="image"><img src="img/logo.svg" alt="logo"></div>
+        <ul>
+            <li>About</li>
+            <li>Works</li>
+            <li>News</li>
+            <li>Contact</li>
+            <li><img src="img/icon-instagram.png" alt=""></li>
+        </ul>
+    </header>
+    <main>
+        <div class="mainvisual">
+            <picture>
+            <source media="(max-width:632px )" srcset="img/mainvisual-sp.jpg">
+            <img src="img/mainvisual-pc.jpg" alt="">
+            </picture>
+        </div>
+        <div class="container">
+          <section class="about">
+            <h1 id="About" class="term">About</h1>
+            <p>Xxxxx Ashley</p>
+            <p>2th Floor xxxxx Building x-x-x Nishiazabu, Minato-ku, Tokyo 106-0031 Japan <br>
+               tel: 000-0000-0000 <br>
+               url: www.xxxxxx.jp<br>
+               mail: xxx@xxxxxx.jp</p>
+            <p>プロフィールテキストテキストテキストテキストテキストテキストテキストテキストテキストストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキストテキスト</p>
+          </section>
+
+          <section>
+            <h1 id="Works" class="term">Works</h1>
+            <div class="flex">
+                <img src="img/works1.jpg" alt="">
+                <img src="img/works2.jpg" alt="">
+                <img src="img/works3.jpg" alt="">
+                <img src="img/works4.jpg" alt="">
+                <img src="img/works5.jpg" alt="">
+                <img src="img/works6.jpg" alt="">
+            </div>
+          </section>
+
+          <section class="news">
+            <h1 id="News" class="term">News</h1>
+            <dl>
+                <dt>2020.XX.XX</dt>
+                <dd>デザイン雑誌「ＸＸＸＸＸＸ Vol.11』に掲載していただきました。</dd>
+                <dt>2020.XX.XX</dt>
+                <dd>ＸＸ月ＸＸ日から写真集「ＸＸＸＸＸＸＸ」の販売を開始します。</dd>
+                <dt>2019.XX.XX</dt>
+                <dd>【イベント開催のお知らせ】テキストテキストテキストテキストテキストテキストテキスト</dd>
+                <dt>2019.XX.XX</dt>
+                <dd>デザイン雑誌「ＸＸＸＸＸＸ Vol.10』に掲載していただきました。</dd>
+                <dt>2019.XX.XX</dt>
+                <dd>【個展開催のお知らせ】テキストテキストテキストテキストテキストテキストテキスト</dd>
+            </dl>
+          </section>
+          
+          <section class="contact">
+           <form action="">
+            <h1 id="Contact" class="term">Contact</h1>
+            <dl>
+                <dt>NAME</dt>
+                <dd><input type="name" id="name"></dd>
+                <dt>E-mail</dt>
+                <dd><input type="email" id="e-mail"></dd>
+                <dt>Message</dt>
+                <dd><textarea type="message" id="message"></textarea></dd>
+            </dl>
+           </form>
+           <div id="btn"><input type="submit" value="送信"></div>
+          </section>
+        </div>
+    </main>
+    <footer>
+        <p>&copy;2026 My Work</p>
+    </footer>
+</body>
+</html>
